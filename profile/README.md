@@ -22,10 +22,20 @@ in memory on the phone and deleted.
 - [aurapph-mobile](https://github.com/AuraPPH/aurapph-mobile) — offline Android app
 - [aurapph-triveni-backend](https://github.com/AuraPPH/aurapph-triveni-backend) — TRIVENI engine, calibration, property tests
 
-## Contribute
-We are unfinished and we want real contributors: tests, translations,
-accessibility, docs, capture-quality gates. Start with a `good first issue`
-in any repo. Read CONTRIBUTING first — safety rules are non-negotiable.
+## Contributors wanted
+
+We are unfinished and want genuine GitHub contributors: TypeScript engine
+tests, Android/Capacitor, accessibility, Hindi/regional translations, docs,
+and capture-quality gates.
+
+- [Call for contributors](https://github.com/AuraPPH/aurapph-triveni-backend/issues/4)
+- [Backend good first issues](https://github.com/AuraPPH/aurapph-triveni-backend/labels/good%20first%20issue)
+- [Mobile good first issues](https://github.com/AuraPPH/aurapph-mobile/labels/good%20first%20issue)
+- [Website good first issues](https://github.com/AuraPPH/aurapph/labels/good%20first%20issue)
+
+Comment on an issue to claim it. Maintainers aim to respond within 48 hours.
+PRs should include a short screen recording of the test/demo. Read
+CONTRIBUTING first — safety rules are non-negotiable.
 
 Built for Health Hackathon 3.0, VIT Bhopal x Johns Hopkins.
 Team: Kartikey Singh (Lead), Dhyey Patel, Shagun, Kislay Kumar, Snehil Sahay.
